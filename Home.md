@@ -26,7 +26,7 @@
 
 ---
 
-## Internet and WWW
+## Access the Internet and WWW
 
 ![Client-Server Network Diagram](images/hardwaremap.png)
 
@@ -36,6 +36,24 @@ Examples of clients:
 - Browsers like Safari, Chrome, Firefox, Microsoft Edge, etc.
 - Certain apps like Dropbox, Teams, Slack, League of Legends
 - The interfaces on smart fridges or an Apple Watch
+
+## History
+
+![Internet timeline from 1965 to 2020](images/image15.png)
+
+### ARPANET
+
+Originally a Department of Defense project, ARPANET was a network of connected computers at a few select universities. It was originally designed for transmitting files at **2.4 kbps**, later upgraded to **50 kbps**.
+
+> 💡 A 1MB file (a little smaller than a photo taken on an iPhone) would take **58 minutes and 15 seconds** to transfer on a 2.4 kbps connection.
+
+![ARPANET map December 1969](images/image30.png)
+*A map of ARPANET from December 1969.*
+
+![ARPANET map August 1972](images/image49.png)
+*A map of ARPANET from August 1972.*  
+Source: [http://som.csudh.edu/fac/lpress/history/arpamaps/](http://som.csudh.edu/fac/lpress/history/arpamaps/)
+
 
 ### Ethernet or Wifi
 
@@ -113,29 +131,21 @@ Connection: close
 
 ![Miami.edu 404 Page](images/image5.png)
 
+## Tim Berners-Lee
+
+![Tim Berners-Lee](images/image45.jpg)
+
+Inventor of the World Wide Web, HTML, the URL system, and HTTP.
+
+The first website: https://info.cern.ch/hypertext/WWW/TheProject.html
+
+![First Website](https://home.cern/wp-content/uploads/2026/05/Screenshot-World-Wide-Web-project-small-2-1024x619.png)
 
 ---
 
-## History
-
-![Internet timeline from 1965 to 2020](images/image15.png)
-
-### ARPANET
-
-Originally a Department of Defense project, ARPANET was a network of connected computers at a few select universities. It was originally designed for transmitting files at **2.4 kbps**, later upgraded to **50 kbps**.
-
-> 💡 A 1MB file (a little smaller than a photo taken on an iPhone) would take **58 minutes and 15 seconds** to transfer on a 2.4 kbps connection.
-
-![ARPANET map December 1969](images/image30.png)
-*A map of ARPANET from December 1969.*
-
-![ARPANET map August 1972](images/image49.png)
-*A map of ARPANET from August 1972.*  
-Source: [http://som.csudh.edu/fac/lpress/history/arpamaps/](http://som.csudh.edu/fac/lpress/history/arpamaps/)
 
 ### Talking About the Web
 
-![Tim Berners-Lee](images/image10.jpg)
 
 | Term | Definition |
 |------|-----------|
@@ -277,12 +287,12 @@ In a traditional hosting environment, developers create files locally and use an
 
 **Web 1.0 Example:**
 
-![Web 1.0 Geocities-style website](images/image17.png)
+![Web 1.0 Geocities-style website](images/image50.png)
 *[Example Geocities site](http://geocitiessites.com/TelevisionCity/Studio/4148/)*
 
 **Web 2.0 Example:**
 
-![Pinterest as Web 2.0 example](images/image18.png)
+![Pinterest as Web 2.0 example](images/image34.png)
 *[Pinterest](https://www.pinterest.com/) — folksonomy / tagging in action*
 
 ### Cookies
@@ -293,7 +303,7 @@ Small blocks of data created by a web server while a user is browsing a website,
 - **Track browsing activity** (buttons clicked, pages visited)
 - **Save form data** (names, addresses, passwords, payment info)
 
-![Cookie Monster eating a cookie](images/image19.png)
+![Cookie Monster eating a cookie](images/image8.png)
 
 → [Wikipedia: HTTP Cookie](https://en.wikipedia.org/wiki/HTTP_cookie)  
 📹 [What are Cookies? (YouTube)](https://www.youtube.com/watch?v=DyO87X04Fj8)  
@@ -303,7 +313,7 @@ Small blocks of data created by a web server while a user is browsing a website,
 
 **Cloud computing** is the ability for a computer to manage resources (data storage, computing power) without direct user management. It allows for a distributed model where servers can host applications dedicated to serving user data, media, or tasks.
 
-![Cloud computing diagram](images/image20.png)
+![Cloud computing diagram](images/image35.png)
 
 → [Wikipedia: Cloud Computing](https://en.wikipedia.org/wiki/Cloud_computing)  
 📹 [What is the Cloud? (YouTube with LEGO)](https://www.youtube.com/watch?v=vqlQr7eufx8)
@@ -336,7 +346,7 @@ Cloud platforms that let users use programming languages to create applications 
 
 Web 3.0 promises a **decentralized internet**.
 
-![Stop trying to make it happen meme](images/image21.png)
+![Stop trying to make it happen meme](images/image17.png)
 
 #### Web 3.0 Characteristics
 - **Semantic Web** — teaches computers what data means, evolving AI capabilities
