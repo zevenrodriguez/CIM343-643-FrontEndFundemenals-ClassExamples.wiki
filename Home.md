@@ -18,7 +18,6 @@
 9. [Image Hosting & Copyright](#image-hosting--copyright)
 10. [Flex & Grid](#flex--grid)
 11. [Media Queries](#media-queries)
-12. [Opportunities for Self-Learning](#opportunities-for-self-learning)
 13. [Google Fonts](#google-fonts)
 14. [Basics of JavaScript](#basics-of-javascript)
 15. [Intro to Express & Codespaces](#intro-to-express--codespaces)
