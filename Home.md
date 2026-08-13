@@ -394,10 +394,13 @@ When making websites we generally use **3 technologies**:
 
 #### Separation of Content and Presentation
 
-![HTML CSS JS diagram](images/image22.png)
+![HTML CSS JS diagram](images/image1.png)
 
 We use HTML to **structure** content, CSS to **present** it, and JavaScript to make things **dynamic**.  
 CSS can create unique layouts for various screen sizes and devices.
+
+![HTML CSS structure for multiple outputs](images/image36.png)
+
 
 ### Back-End Developer
 
