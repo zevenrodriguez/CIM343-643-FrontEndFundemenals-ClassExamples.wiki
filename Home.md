@@ -26,32 +26,6 @@
 
 ---
 
-## About This Course
-
-This course focuses on job-ready skills and production workflow techniques in highest demand for front-end web developers. Students will learn, practice and demonstrate the skills and principles needed to make effective use of these technologies.
-
-Graduate students are expected to exhibit more critical thinking and more complex creative projects.
-
-### Course Objectives
-
-- Materialize ideas as interactive websites
-- Collaborate with development teams efficiently
-- Apply computational thinking skills to other fields
-
-**Prerequisites:** None
-
-### Materials
-
-**Optional Textbook:**
-
-![Murach's Modern JavaScript](images/image1.png)
-
-**Murach's Modern JavaScript** by Mary Delamater  
-16 chapters · 608 pages · 242 illustrations  
-Published March 2024 · ISBN 978-1-943873-14-2
-
----
-
 ## Internet and WWW
 
 ![Client-Server Network Diagram](images/hardwaremap.png)
@@ -62,6 +36,24 @@ Examples of clients:
 - Browsers like Safari, Chrome, Firefox, Microsoft Edge, etc.
 - Certain apps like Dropbox, Teams, Slack, League of Legends
 - The interfaces on smart fridges or an Apple Watch
+
+### Ethernet or Wifi
+
+![Ethernet and Wifi](images/ethernetandwifi.png)
+
+
+### TCP/IP (Transmission Control Protocol/Internet Protocol)
+
+TCP/IP is a protocol for how information should be transmitted. It dictates how it will be packaged, sent, and received over a network.
+
+![Circuit Switched vs Packet Switched](images/image11.png)
+
+### Packets
+
+Information, files, and messages are cut into small chunks — often called **packets** — that are then sent over a network. At the destination, the packets are reassembled.
+
+![Packet routing diagram](images/image2.png)
+
 
 ### HTTP (Hyper Text Transfer Protocol)
 
@@ -121,17 +113,6 @@ Connection: close
 
 ![Miami.edu 404 Page](images/image5.png)
 
-### TCP/IP (Transmission Control Protocol/Internet Protocol)
-
-TCP/IP is a protocol for how information should be transmitted. It dictates how it will be packaged, sent, and received over a network.
-
-![Circuit Switched vs Packet Switched](images/image11.png)
-
-### Packets
-
-Information, files, and messages are cut into small chunks — often called **packets** — that are then sent over a network. At the destination, the packets are reassembled.
-
-![Packet routing diagram](images/image2.png)
 
 ---
 
