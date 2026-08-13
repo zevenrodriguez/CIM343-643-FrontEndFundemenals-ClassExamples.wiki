@@ -54,7 +54,7 @@ Published March 2024 · ISBN 978-1-943873-14-2
 
 ## Internet and WWW
 
-![Client-Server Network Diagram](images/image2.png)
+![Client-Server Network Diagram](images/hardwaremap.png)
 
 Users access information on servers, in datastores, and in the cloud, by using **clients** — generally any client software that can interact with the internet and a device that has the [TCP/IP](#tcpip) protocol built in.
 
@@ -115,29 +115,29 @@ Connection: close
 
 **Chrome 404 Error** — In your Chrome address bar type: `chrome://dino`
 
-![Chrome 404 Dino Game](images/image3.png)
+![Chrome 404 Dino Game](images/image19.png)
 
 **miami.edu 404 Error Example:**
 
-![Miami.edu 404 Page](images/image4.png)
+![Miami.edu 404 Page](images/image5.png)
 
 ### TCP/IP (Transmission Control Protocol/Internet Protocol)
 
 TCP/IP is a protocol for how information should be transmitted. It dictates how it will be packaged, sent, and received over a network.
 
-![Circuit Switched vs Packet Switched](images/image5.png)
+![Circuit Switched vs Packet Switched](images/image11.png)
 
 ### Packets
 
 Information, files, and messages are cut into small chunks — often called **packets** — that are then sent over a network. At the destination, the packets are reassembled.
 
-![Packet routing diagram](images/image6.png)
+![Packet routing diagram](images/image2.png)
 
 ---
 
 ## History
 
-![Internet timeline from 1965 to 2020](images/image7.png)
+![Internet timeline from 1965 to 2020](images/image15.png)
 
 ### ARPANET
 
@@ -145,10 +145,10 @@ Originally a Department of Defense project, ARPANET was a network of connected c
 
 > 💡 A 1MB file (a little smaller than a photo taken on an iPhone) would take **58 minutes and 15 seconds** to transfer on a 2.4 kbps connection.
 
-![ARPANET map December 1969](images/image8.png)
+![ARPANET map December 1969](images/image30.png)
 *A map of ARPANET from December 1969.*
 
-![ARPANET map August 1972](images/image9.png)
+![ARPANET map August 1972](images/image49.png)
 *A map of ARPANET from August 1972.*  
 Source: [http://som.csudh.edu/fac/lpress/history/arpamaps/](http://som.csudh.edu/fac/lpress/history/arpamaps/)
 
@@ -185,8 +185,6 @@ Source: [http://som.csudh.edu/fac/lpress/history/arpamaps/](http://som.csudh.edu
 
 ### Uniform Resource Locators (URL)
 
-![URL breakdown diagram](images/image11.png)
-
 ```
 http://www.mywebsite.com/about-me/index.html
   A         B       C    D    E        F   G
@@ -219,7 +217,7 @@ http://www.mywebsite.com/about-me/index.html
 
 **Internet Corporation for Assigned Names and Numbers** — an American multi-stakeholder nonprofit responsible for coordinating the maintenance and procedures of several databases related to the namespaces and numerical spaces of the Internet.
 
-![ICANN structure diagram](images/image12.png)
+![ICANN structure diagram](images/image18.png)
 
 #### How Are Top-Level Domains Proposed?
 
@@ -242,7 +240,7 @@ A domain name and its matching IP is called a **DNS Record**. When you type a we
 2. If not found, message goes to **resolving nameservers** (run by your ISP)
 3. If still not found, checks **root nameservers** (designated servers around the world)
 
-![How Domain Name System Works](images/image13.png)
+![How Domain Name System Works](images/image37.png)
 
 #### DNS Record Types
 
@@ -265,11 +263,11 @@ In a traditional hosting environment, developers create files locally and use an
 | **VPS (Virtual Private Server)** | A virtual operating system on a server; allows backend code and applications |
 | **Dedicated Server** | Files hosted on a single physical server; full control |
 
-![Server rack](images/image14.png)
+![Server rack](images/sharedhosting.png)
 
-**FTP Client Example (Cyberduck):**
+<!-- **FTP Client Example (Cyberduck):**
 
-![Cyberduck FTP client screenshot](images/image16.jpg)
+![Cyberduck FTP client screenshot](images/image16.jpg) -->
 
 #### Content Management Systems (CMS)
 
