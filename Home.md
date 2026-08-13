@@ -7,18 +7,18 @@
 
 ## Table of Contents
 
-1. [About This Course](#about-this-course)
-2. [Internet and WWW](#internet-and-www)
-3. [Publishing Your Website](#publishing-your-website)
-4. [Evolution of the WWW](#evolution-of-the-www)
-5. [What Is Your Role?](#what-is-your-role)
-6. [Intro to HTML](#intro-to-html)
-7. [Accessibility](#accessibility)
-8. [Understanding File Structure](#understanding-file-structure)
-9. [Intro to CSS](#intro-to-css)
-10. [Image Hosting & Copyright](#image-hosting--copyright)
-11. [Flex & Grid](#flex--grid)
-12. [Media Queries](#media-queries)
+1. [Access the Internet and WWW](#access-the-internet-and-www)
+2. [Publishing Your Website](#publishing-your-website)
+3. [Evolution of the WWW](#evolution-of-the-www)
+4. [What Is Your Role?](#what-is-your-role)
+5. [Intro to HTML](#intro-to-html)
+6. [Accessibility](#accessibility)
+7. [Understanding File Structure](#understanding-file-structure)
+8. [Intro to CSS](#intro-to-css)
+9. [Image Hosting & Copyright](#image-hosting--copyright)
+10. [Flex & Grid](#flex--grid)
+11. [Media Queries](#media-queries)
+12. [Opportunities for Self-Learning](#opportunities-for-self-learning)
 13. [Google Fonts](#google-fonts)
 14. [Basics of JavaScript](#basics-of-javascript)
 15. [Intro to Express & Codespaces](#intro-to-express--codespaces)
@@ -26,7 +26,7 @@
 
 ---
 
-## Access the Internet and WWW
+# Access the Internet and WWW
 
 ![Client-Server Network Diagram](images/hardwaremap.png)
 
@@ -160,7 +160,7 @@ The first website: https://info.cern.ch/hypertext/WWW/TheProject.html
 
 ---
 
-## Publishing Your Website
+# Publishing Your Website
 
 ### Domain
 
@@ -425,7 +425,7 @@ GitHub is a **cloud-based platform** that hosts Git repositories online. It adds
 
 ---
 
-## Intro to HTML
+# Intro to HTML
 
 HTML is a **markup language** used to structure content on the web. It tells the browser whether something is supposed to be an image, a list item, or a paragraph.
 
@@ -664,7 +664,7 @@ Open files based on the relative location of the current file:
 
 ---
 
-## Intro to CSS
+# Intro to CSS
 
 ### Before CSS
 
@@ -916,7 +916,7 @@ body {
 
 ---
 
-## Basics of JavaScript
+# Basics of JavaScript
 
 ### Accessing the DOM
 
@@ -1104,7 +1104,7 @@ toggleButton.addEventListener("click", function() {
 
 ---
 
-## Intro to Express & Codespaces
+# Intro to Express & Codespaces
 
 > **Node.js is the engine. Express.js is the car built around the engine.**
 
@@ -1242,110 +1242,32 @@ A **RESTful URL** is a clean, predictable web address that points to a specific 
 | Update | `PUT` | `/students/123` | Replace student 123 |
 | Delete | `DELETE` | `/students/123` | Delete student 123 |
 
-### Getting Started with Express
+## Quick Start
+
+To run this application:
 
 ```bash
-# Install Express generator
-npx express-generator --view=hbs
-
-# Start app
+npm install
 npm start
-
-# Stop app
-Ctrl + C
 ```
 
-→ [Express "Hello World" example](https://expressjs.com/en/starter/hello-world.html)  
-→ [Express application generator](https://expressjs.com/en/starter/generator.html)
+The server will start on port 3000 (or the port specified in your environment).
 
-### Getting Started with Handlebars (HBS)
+---
 
-[Handlebars](https://handlebarsjs.com/) is a simple templating language.
+## Overview
 
-```html
-<p>{{firstname}} {{lastname}}</p>
-```
+This application is a Node.js web application using:
+- **Express**: Web framework for Node.js
+- **Sequelize**: ORM (Object-Relational Mapping) for database operations
+- **SQLite**: Lightweight database
+- **Handlebars (HBS)**: Templating engine
 
-A handlebars expression is `{{`, some contents, followed by `}}`. When executed, these expressions are replaced with values from an input object.
+---
 
-→ [hbs on npm](https://www.npmjs.com/package/hbs)
+## Application Setup (`app.js`)
 
-### Adding a Database
-
-```bash
-npm install sequelize
-npm install sqlite3 --build-from-source
-```
-
-#### What Is Sequelize?
-
-**Sequelize is a translator** — an **ORM (Object-Relational Mapper)** that translates your JavaScript objects into SQL commands.
-
-**Without Sequelize (The Hard Way):**
-```javascript
-const query = 'SELECT * FROM users WHERE id = ?';
-db.query(query, [userId], (error, results) => {
-  const user = results[0];
-  res.json(user);
-});
-```
-
-**With Sequelize (The Easy Way):**
-```javascript
-const user = await User.findByPk(userId);
-res.json(user);
-```
-
-#### Key Features
-
-| Feature | Description |
-|---------|-------------|
-| **Models** | JavaScript classes mapping to database tables |
-| **CRUD Methods** | Built-in functions for all common database operations |
-| **Associations** | Define relationships between models |
-| **Migrations** | Version control for your database |
-
-#### Sequelize CRUD Methods
-
-| HTTP Method | CRUD | Sequelize Method |
-|-------------|------|-----------------|
-| `GET` | Read | `User.findAll()` / `User.findByPk()` |
-| `POST` | Create | `User.create({ ... })` |
-| `PUT` | Update | `User.update({ ... }, { where: ... })` |
-| `DELETE` | Delete | `User.destroy({ where: ... })` |
-
-#### Define Sequelize
-
-```javascript
-const { Sequelize, DataTypes } = require('sequelize');
-const storage = require('path').join(__dirname, 'data', 'database.sqlite');
-
-const sequelize = new Sequelize({
-  dialect: 'sqlite',
-  storage,
-  logging: false
-});
-
-sequelize.sync().then(() => {
-  console.log('Database synced');
-}).catch(err => {
-  console.error('Unable to sync database:', err);
-});
-```
-
-#### Define a Model
-
-```javascript
-// Task model
-const Task = sequelize.define('Task', {
-  name: { type: DataTypes.STRING, allowNull: false },
-  description: { type: DataTypes.TEXT }
-});
-```
-
-### Application Setup (app.js)
-
-#### Dependencies
+### 1. **Dependencies**
 
 ```javascript
 var createError = require('http-errors');
@@ -1355,48 +1277,57 @@ var cookieParser = require('cookie-parser');
 var logger = require('morgan');
 var hbs = require('hbs');
 const fs = require('fs');
-const { Sequelize, DataTypes } = require('sequelize');
+const { Sequelize } = require('sequelize');
+const { DataTypes } = require('sequelize');
 ```
 
-| Dependency | Purpose |
-|-----------|---------|
-| `express` | Web framework |
-| `sequelize` | ORM for database operations |
-| `hbs` | Handlebars templating engine |
-| `morgan` | HTTP request logger |
-| `fs` | File system module |
+**Key Dependencies:**
+- `express`: Web framework for Node.js
+- `sequelize`: ORM (Object-Relational Mapping) for database operations
+- `hbs`: Handlebars templating engine
+- `morgan`: HTTP request logger
+- `fs`: File system module for directory operations
 
-#### Middleware Configuration
+---
+
+### 2. **Express Application Configuration**
 
 ```javascript
 var app = express();
 
+// View engine setup
 app.set('views', path.join(__dirname, 'views'));
 app.set('view engine', 'hbs');
 
+// Middleware
 app.use(logger('dev'));
 app.use(express.json());
 app.use(express.urlencoded({ extended: false }));
 app.use(cookieParser());
 app.use(express.static(path.join(__dirname, 'public')));
 
-hbs.registerPartials(path.join(__dirname, 'views', 'partials'));
+// Registering Partials
+hbs.registerPartials(path.join(__dirname, 'views', 'partials'))
+hbs.registerPartial('partial_name', 'partial value');
 ```
 
-| Middleware | Purpose |
-|-----------|---------|
-| `logger('dev')` | Logs HTTP requests to console |
-| `express.json()` | Parses incoming JSON payloads |
-| `express.urlencoded()` | Parses URL-encoded form data |
-| `cookieParser()` | Parses cookies |
-| `express.static()` | Serves static files from `public` directory |
+**Middleware Explanation:**
+- `logger('dev')`: Logs HTTP requests to the console
+- `express.json()`: Parses incoming JSON payloads
+- `express.urlencoded({ extended: false })`: Parses URL-encoded form data
+- `cookieParser()`: Parses cookies in requests
+- `express.static()`: Serves static files from the `public` directory
 
-#### Database Setup
+---
+
+### 3. **Database Setup (Sequelize + SQLite)**
 
 ```javascript
+// Setup database
 const dataDirectory = path.join(__dirname, 'data');
 const storage = path.join(dataDirectory, 'database.sqlite');
 
+// Ensure the data directory exists
 fs.mkdirSync(dataDirectory, { recursive: true });
 
 const sequelize = new Sequelize({
@@ -1405,22 +1336,46 @@ const sequelize = new Sequelize({
   logging: false
 });
 
+// Define the Task model
 const Task = sequelize.define('Task', {
   name: { type: DataTypes.STRING, allowNull: false },
   description: { type: DataTypes.TEXT }
 });
 
+// Sync database (creates tables if they don't exist)
 async function syncDB() {
   await sequelize.sync();
 }
+
 syncDB().catch(console.error);
 ```
 
-> 💡 Sequelize automatically adds `id`, `createdAt`, and `updatedAt` fields to every model.
+**Database Configuration Breakdown:**
 
-### Route for Creating Database Entries
+1. **Storage Location**: Creates a `data` directory and stores `database.sqlite` file inside it
+2. **Sequelize Instance**: 
+   - `dialect: 'sqlite'`: Uses SQLite database
+   - `storage`: Path to the database file
+   - `logging: false`: Disables SQL query logging
 
-#### GET Route — Display Form
+3. **Task Model Definition**:
+   - `name`: String field, required (cannot be null)
+   - `description`: Text field, optional
+   - Sequelize automatically adds `id`, `createdAt`, and `updatedAt` fields
+
+4. **Database Synchronization**: 
+   - `sequelize.sync()` creates tables in the database if they don't exist
+   - Called on application startup
+
+---
+
+## Route for Creating Database Entries
+
+### The `/addtask` Route (Complete Flow)
+
+This route demonstrates the complete pattern for creating database entries in your application.
+
+#### **GET Route - Display Form**
 
 ```javascript
 app.get('/addtask', function(req, res, next) {
@@ -1428,13 +1383,22 @@ app.get('/addtask', function(req, res, next) {
 });
 ```
 
-#### POST Route — Create Database Entry
+**Purpose**: Renders the HTML form where users can input task data
+
+**Flow**:
+1. User navigates to `/addtask`
+2. Server renders the `addtask.hbs` template
+3. Template displays a form with `name` and `description` fields
+
+---
+
+#### **POST Route - Create Database Entry**
 
 ```javascript
 app.post('/addtask', async function(req, res, next) {
   try {
     const created = await Task.create({
-      name: req.body.name,
+      name: req.body.name, 
       description: req.body.description
     });
     res.json(created);
@@ -1444,65 +1408,162 @@ app.post('/addtask', async function(req, res, next) {
 });
 ```
 
-#### The HTML Form (addtask.hbs)
+**Purpose**: Receives form data and creates a new Task entry in the database
 
-```html
+**Detailed Breakdown**:
+
+1. **Async Function**: Uses `async/await` for asynchronous database operations
+
+2. **Try-Catch Block**: Handles errors gracefully
+   - Success: Returns created task as JSON
+   - Failure: Passes error to Express error handler
+
+3. **`Task.create()`**: Sequelize method that:
+   - Creates a new Task record
+   - Inserts it into the database
+   - Returns the created object with auto-generated `id`, `createdAt`, `updatedAt`
+
+4. **Request Body Access**: 
+   - `req.body.name`: Gets the `name` field from the form
+   - `req.body.description`: Gets the `description` field from the form
+   - Enabled by `express.urlencoded()` middleware
+
+5. **Response**: 
+   - `res.json(created)`: Sends the created task object as JSON response
+   - Includes all fields: `id`, `name`, `description`, `createdAt`, `updatedAt`
+
+---
+
+### The HTML Form (addtask.hbs)
+
+```handlebars
 <h1>{{title}}</h1>
 <form action="/addtask" method="post">
   <label for="task">Task:</label>
   <input type="text" id="name" name="name" required>
   <label for="description">Description:</label>
-  <input type="text" id="description" name="description" required>
+  <input type="text" id="name" name="description" required>
+  
   <button type="submit">Submit</button>
 </form>
 ```
 
-### Complete Data Flow
+**Form Attributes**:
+- `action="/addtask"`: Submits to the POST `/addtask` route
+- `method="post"`: Uses HTTP POST method
+- `name="name"` and `name="description"`: Field names that become `req.body.name` and `req.body.description`
+
+---
+
+## Complete Data Flow Diagram
 
 ```
-User Browser              Express Server            Database
-     |                          |                        |
-     |--GET /addtask--------->  |                        |
-     |                          |                        |
-     |<--Render addtask.hbs--   |                        |
-     |  (HTML form)             |                        |
-     |                          |                        |
-     |--POST /addtask---------> |                        |
-     |  (name, description)     |                        |
-     |                          |--Task.create()-------> |
-     |                          |                        |
-     |                          |<--Created task object- |
-     |                          |   (id, timestamps)     |
-     |<--JSON response-------   |                        |
-     |  (created task)          |                        |
+User Browser                Express Server              Database
+     |                            |                         |
+     |--GET /addtask----------->  |                         |
+     |                            |                         |
+     |<--Render addtask.hbs----   |                         |
+     |  (HTML form)               |                         |
+     |                            |                         |
+     |--POST /addtask-----------> |                         |
+     |  (name, description)       |                         |
+     |                            |--Task.create()--------> |
+     |                            |                         |
+     |                            |<--Created task object-- |
+     |                            |   (with id, timestamps) |
+     |<--JSON response-----------  |                         |
+     |  (created task)            |                         |
 ```
 
-### Error Handling
+---
+
+## Error Handling
 
 ```javascript
+// Error handler
 app.use(function(err, req, res, next) {
   res.locals.message = err.message;
   res.locals.error = req.app.get('env') === 'development' ? err : {};
+  
   res.status(err.status || 500);
   res.render('error');
 });
 ```
 
-### Available Routes
+**Error Handling Flow**:
+- If `Task.create()` fails (e.g., validation error, database connection issue)
+- `next(err)` passes the error to the error handler
+- Error page is rendered with appropriate status code
 
-| Method | Route | Description |
-|--------|-------|-------------|
-| `GET` | `/` | Home page |
-| `GET` | `/page2` | Example page 2 |
-| `GET` | `/form` | Form example |
-| `POST` | `/form` | Form submission handler |
-| `GET` | `/guess` | Number guessing game |
-| `POST` | `/guess` | Guess submission handler |
-| `GET` | `/addtask` | Add task form |
-| `POST` | `/addtask` | Create new task in database |
-| `GET` | `/:name` | Dynamic route with parameter |
+---
 
-### Project Structure
+## How to Extend This Pattern
+
+To create new database models and routes, follow this pattern:
+
+### 1. **Define a New Model**
+
+```javascript
+const User = sequelize.define('User', {
+  username: { type: DataTypes.STRING, allowNull: false, unique: true },
+  email: { type: DataTypes.STRING, allowNull: false },
+  age: { type: DataTypes.INTEGER }
+});
+```
+
+### 2. **Create GET Route for Form**
+
+```javascript
+app.get('/adduser', function(req, res, next) {
+  res.render('adduser', { title: 'Add User' });
+});
+```
+
+### 3. **Create POST Route for Database Entry**
+
+```javascript
+app.post('/adduser', async function(req, res, next) {
+  try {
+    const created = await User.create({
+      username: req.body.username,
+      email: req.body.email,
+      age: req.body.age
+    });
+    res.json(created);
+  } catch(err) {
+    next(err);
+  }
+});
+```
+
+### 4. **Create Form Template**
+
+```handlebars
+<form action="/adduser" method="post">
+  <input type="text" name="username" required>
+  <input type="email" name="email" required>
+  <input type="number" name="age">
+  <button type="submit">Submit</button>
+</form>
+```
+
+---
+
+## Available Routes
+
+- **`GET /`** - Home page
+- **`GET /page2`** - Example page 2
+- **`GET /form`** - Form example
+- **`POST /form`** - Form submission handler
+- **`GET /guess`** - Number guessing game
+- **`POST /guess`** - Guess submission handler
+- **`GET /addtask`** - Add task form
+- **`POST /addtask`** - Create new task in database
+- **`GET /:name`** - Dynamic route with parameter
+
+---
+
+## Project Structure
 
 ```
 FFSpring26Express/
@@ -1519,19 +1580,35 @@ FFSpring26Express/
 │   ├── error.hbs        # Error page
 │   └── ...
 ├── package.json          # Project dependencies
-└── README.md
+└── README.md            # This file
 ```
 
-### Key Takeaways
+---
 
-- ✅ **Database Setup:** Sequelize configured with SQLite, models defined with DataTypes
-- ✅ **Route Pattern:** GET route renders form, POST route creates database entry
-- ✅ **Async/Await:** All database operations use async functions
-- ✅ **Error Handling:** Try-catch blocks ensure graceful error handling
-- ✅ **Middleware:** `express.urlencoded()` enables `req.body` access for form data
-- ✅ **Response:** Created entries returned as JSON with auto-generated fields
+## Key Takeaways
+
+✅ **Database Setup**: Sequelize is configured with SQLite, and models are defined with DataTypes  
+✅ **Route Pattern**: GET route renders form, POST route creates database entry  
+✅ **Async/Await**: All database operations use async functions  
+✅ **Error Handling**: Try-catch blocks ensure graceful error handling  
+✅ **Middleware**: `express.urlencoded()` enables `req.body` access for form data  
+✅ **Response**: Created entries are returned as JSON with auto-generated fields
+
+This pattern provides a solid foundation for building CRUD (Create, Read, Update, Delete) applications with Express and Sequelize!
 
 ---
+
+## Further Development
+
+This is your starting point! You can:
+- Add more models and routes
+- Implement user authentication
+- Add validation and data sanitization
+- Create views to display database records
+- Implement update and delete operations
+- Deploy to a hosting service
+
+When you're ready, you can publish this branch to create a GitHub repository and share your work!
 
 ## Deploying with Render.com
 
