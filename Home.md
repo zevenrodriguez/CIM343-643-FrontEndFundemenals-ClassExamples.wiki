@@ -7,21 +7,22 @@
 
 ## Table of Contents
 
-1. [Access the Internet and WWW](#access-the-internet-and-www)
-2. [Publishing Your Website](#publishing-your-website)
-3. [Evolution of the WWW](#evolution-of-the-www)
-4. [What Is Your Role?](#what-is-your-role)
-5. [Intro to HTML](#intro-to-html)
-6. [Accessibility](#accessibility)
-7. [Understanding File Structure](#understanding-file-structure)
-8. [Intro to CSS](#intro-to-css)
-9. [Image Hosting & Copyright](#image-hosting--copyright)
-10. [Flex & Grid](#flex--grid)
-11. [Media Queries](#media-queries)
-13. [Google Fonts](#google-fonts)
-14. [Basics of JavaScript](#basics-of-javascript)
-15. [Intro to Express & Codespaces](#intro-to-express--codespaces)
-16. [Deploying with Render.com](#deploying-with-rendercom)
+* [Access the Internet and WWW](#access-the-internet-and-www)
+* [Publishing Your Website](#publishing-your-website)
+* [Evolution of the WWW](#evolution-of-the-www)
+* [What Is Your Role?](#what-is-your-role)
+* [Environtment Setup](#Environment-Setup)
+* [Intro to HTML](#intro-to-html)
+* [Accessibility](#accessibility)
+* [Understanding File Structure](#understanding-file-structure)
+* [Intro to CSS](#intro-to-css)
+* [Image Hosting & Copyright](#image-hosting--copyright)
+* [Flex & Grid](#flex--grid)
+* [Media Queries](#media-queries)
+* [Google Fonts](#google-fonts)
+* [Basics of JavaScript](#basics-of-javascript)
+* [Intro to Express & Codespaces](#intro-to-express--codespaces)
+* [Deploying with Render.com](#deploying-with-rendercom)
 
 ---
 
@@ -399,7 +400,7 @@ Back-end development refers to the development of **server-side logic** that pow
 **Common Backend Languages:**
 - Python · Ruby · Java · PHP · JavaScript/Node.js
 
-### Environment Setup
+# Environment Setup
 
 #### Git
 
