@@ -430,6 +430,8 @@ GitHub is a **cloud-based platform** that hosts Git repositories online. It adds
 
 > **Git is the tool. GitHub is the place where you use that tool with others.**
 
+![Git vs Github](images/image52.png)
+
 ---
 
 ## Intro to HTML
