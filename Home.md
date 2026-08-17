@@ -133,7 +133,7 @@ Connection: close
 
 ## Tim Berners-Lee
 
-![Tim Berners-Lee](images/image45.jpg)
+![Tim Berners-Lee](images/image45.png)
 
 Inventor of the World Wide Web, HTML, the URL system, and HTTP.
 
