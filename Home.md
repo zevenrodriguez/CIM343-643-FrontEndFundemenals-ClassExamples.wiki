@@ -816,13 +816,13 @@ Run your CSS through the [CSS Validator](https://jigsaw.w3.org/css-validator/) t
 
 ---
 
-# CSS Position
+### CSS Position
 
 Demo: [`positionexamples/index.html`](index.html)
 
 The `position` property controls how an element is placed in the document. This demo covers `static`, `relative`, `absolute`, and `sticky`.
 
-## static (default)
+#### static (default)
 
 Every element starts as `position: static`. It follows normal document flow, and `top`/`left`/`right`/`bottom`/`z-index` have no effect.
 
@@ -832,7 +832,7 @@ Every element starts as `position: static`. It follows normal document flow, and
 }
 ```
 
-## relative
+#### relative
 
 The element stays in normal flow (its original space is reserved), but can be shifted from that position using `top`/`left`/`right`/`bottom`. Because it's still "in flow," other elements don't reposition around it — a shifted `relative` box can visually overlap its neighbors.
 
@@ -844,7 +844,7 @@ The element stays in normal flow (its original space is reserved), but can be sh
 }
 ```
 
-## absolute
+#### absolute
 
 The element is removed from normal flow entirely (other elements act like it isn't there) and is positioned relative to its **nearest positioned ancestor** — the closest parent with `position` set to anything other than `static`. If no ancestor is positioned, it's placed relative to the `<html>` element.
 
@@ -860,7 +860,7 @@ The element is removed from normal flow entirely (other elements act like it isn
 }
 ```
 
-## sticky
+#### sticky
 
 A hybrid of `relative` and `fixed`. The element scrolls normally until it reaches the offset you set (e.g. `top: 0`), then it "sticks" in place like `position: fixed` — but only while its parent container is in view. Once the parent scrolls out of view, the element unsticks and scrolls away with it.
 
@@ -873,7 +873,7 @@ A hybrid of `relative` and `fixed`. The element scrolls normally until it reache
 
 Requires at least one offset (`top`, `right`, `bottom`, or `left`) to work, and can be broken by an ancestor with `overflow: hidden/scroll/auto`.
 
-## Stacking order (`z-index`)
+#### Stacking order (`z-index`)
 
 When positioned elements overlap, later elements in the DOM stack on top by default. Use `z-index` to override that order — higher values stack above lower ones. `z-index` only applies to positioned elements (anything other than `static`).
 
@@ -885,7 +885,7 @@ When positioned elements overlap, later elements in the DOM stack on top by defa
 }
 ```
 
-## Quick reference
+#### Quick reference
 
 | Value | Stays in normal flow? | Responds to offsets? | Positioned relative to |
 |---|---|---|---|
