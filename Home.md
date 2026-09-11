@@ -816,6 +816,85 @@ Run your CSS through the [CSS Validator](https://jigsaw.w3.org/css-validator/) t
 
 ---
 
+# CSS Position
+
+Demo: [`positionexamples/index.html`](index.html)
+
+The `position` property controls how an element is placed in the document. This demo covers `static`, `relative`, `absolute`, and `sticky`.
+
+## static (default)
+
+Every element starts as `position: static`. It follows normal document flow, and `top`/`left`/`right`/`bottom`/`z-index` have no effect.
+
+```css
+.box {
+    /* no position set = static */
+}
+```
+
+## relative
+
+The element stays in normal flow (its original space is reserved), but can be shifted from that position using `top`/`left`/`right`/`bottom`. Because it's still "in flow," other elements don't reposition around it — a shifted `relative` box can visually overlap its neighbors.
+
+```css
+.relative {
+    position: relative;
+    top: 20px;
+    left: 40px;
+}
+```
+
+## absolute
+
+The element is removed from normal flow entirely (other elements act like it isn't there) and is positioned relative to its **nearest positioned ancestor** — the closest parent with `position` set to anything other than `static`. If no ancestor is positioned, it's placed relative to the `<html>` element.
+
+```css
+.container {
+    position: relative; /* becomes the reference point */
+}
+
+.absolute {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+}
+```
+
+## sticky
+
+A hybrid of `relative` and `fixed`. The element scrolls normally until it reaches the offset you set (e.g. `top: 0`), then it "sticks" in place like `position: fixed` — but only while its parent container is in view. Once the parent scrolls out of view, the element unsticks and scrolls away with it.
+
+```css
+.sticky-nav {
+    position: sticky;
+    top: 0;
+}
+```
+
+Requires at least one offset (`top`, `right`, `bottom`, or `left`) to work, and can be broken by an ancestor with `overflow: hidden/scroll/auto`.
+
+## Stacking order (`z-index`)
+
+When positioned elements overlap, later elements in the DOM stack on top by default. Use `z-index` to override that order — higher values stack above lower ones. `z-index` only applies to positioned elements (anything other than `static`).
+
+```css
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    z-index: 10; /* keeps the nav above overlapping relative/absolute boxes */
+}
+```
+
+## Quick reference
+
+| Value | Stays in normal flow? | Responds to offsets? | Positioned relative to |
+|---|---|---|---|
+| `static` | Yes | No | n/a |
+| `relative` | Yes (space reserved) | Yes | Its own normal position |
+| `absolute` | No | Yes | Nearest positioned ancestor |
+| `sticky` | Yes, until threshold | Yes | Nearest scrolling ancestor |
+
+
 ## Flex & Grid
 
 ### Guide to Flexbox
