@@ -818,7 +818,7 @@ Run your CSS through the [CSS Validator](https://jigsaw.w3.org/css-validator/) t
 
 ### CSS Position
 
-Demo: [`positionexamples/index.html`](index.html)
+Demo: [`positionexamples/index.html`](https://github.com/zevenrodriguez/CIM343-643-FrontEndFundemenals-ClassExamples/tree/main/positionexamples)
 
 The `position` property controls how an element is placed in the document. This demo covers `static`, `relative`, `absolute`, and `sticky`.
 
